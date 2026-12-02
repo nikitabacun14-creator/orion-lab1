@@ -1,0 +1,307 @@
+/* Лабораторная работа 1.2 — все стили вынесены в отдельный файл */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Verdana, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #e7ecff;
+    background-color: #0b1026;
+    background-image: radial-gradient(circle at 15% 10%, rgba(90, 120, 255, 0.18), transparent 45%),
+                      radial-gradient(circle at 85% 0%, rgba(180, 90, 255, 0.16), transparent 40%);
+    background-attachment: fixed;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: #8ab4ff;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #c3d6ff;
+}
+
+/* ---------- Шапка ---------- */
+
+.header {
+    background-color: rgba(8, 12, 32, 0.92);
+    border-bottom: 1px solid #22305e;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.header__inner {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 14px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.header__logo {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.header__logo span {
+    color: #ffcf70;
+}
+
+.header__nav a {
+    display: inline-block;
+    margin-left: 18px;
+    padding: 4px 0;
+    color: #dfe7ff;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+}
+
+.header__nav a:hover {
+    border-bottom-color: #ffcf70;
+    color: #ffcf70;
+}
+
+/* ---------- Секции ---------- */
+
+.section {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 45px 20px;
+}
+
+.section--dark {
+    max-width: none;
+    background-color: rgba(14, 20, 46, 0.75);
+    border-top: 1px solid #1d2a52;
+    border-bottom: 1px solid #1d2a52;
+}
+
+/* контент внутри тёмной секции снова ограничиваем по ширине */
+.section--dark > * {
+    max-width: 920px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section h1 {
+    font-size: 40px;
+    line-height: 1.15;
+    margin-bottom: 16px;
+    color: #ffffff;
+}
+
+.section h2 {
+    font-size: 28px;
+    margin-bottom: 14px;
+    color: #ffffff;
+}
+
+.section h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.section p {
+    margin-bottom: 14px;
+}
+
+.lead {
+    font-size: 18px;
+    color: #c6d1f2;
+}
+
+.note {
+    font-size: 14px;
+    color: #93a0c6;
+}
+
+/* ---------- Картинка ---------- */
+
+.figure {
+    margin: 24px auto 30px;
+}
+
+.figure img {
+    width: 100%;
+    border: 1px solid #2b3a6b;
+    border-radius: 10px;
+}
+
+.figure figcaption {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #93a0c6;
+}
+
+/* ---------- Списки ---------- */
+
+.list {
+    margin: 0 0 10px 22px;
+}
+
+.list li {
+    margin-bottom: 6px;
+}
+
+.contacts {
+    margin: 0 0 10px 22px;
+}
+
+.contacts li {
+    margin-bottom: 8px;
+}
+
+/* ---------- Карточки ---------- */
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin: 22px auto;
+}
+
+.card {
+    flex: 1 1 220px;
+    padding: 16px;
+    background-color: rgba(28, 38, 80, 0.6);
+    border: 1px solid #2b3a6b;
+    border-radius: 10px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 15px;
+    color: #c6d1f2;
+    margin-bottom: 0;
+}
+
+/* ---------- Таблица ---------- */
+
+.table-wrap {
+    overflow-x: auto;
+    margin-top: 18px;
+}
+
+.planets {
+    width: 100%;
+    min-width: 520px;
+    border-collapse: collapse;
+    font-size: 15px;
+    background-color: rgba(20, 28, 60, 0.6);
+}
+
+.planets caption {
+    caption-side: top;
+    text-align: left;
+    padding-bottom: 10px;
+    font-size: 14px;
+    color: #93a0c6;
+}
+
+.planets th,
+.planets td {
+    border: 1px solid #2b3a6b;
+    padding: 10px 12px;
+    text-align: left;
+}
+
+.planets thead th {
+    background-color: #1b2a5b;
+    color: #ffffff;
+}
+
+/* заливка нечётных строк таблицы */
+.planets tbody tr:nth-child(odd) {
+    background-color: #16204a;
+}
+
+.planets tbody tr:hover {
+    background-color: #23305e;
+}
+
+/* ---------- Подвал ---------- */
+
+.footer {
+    padding: 25px 20px 40px;
+    text-align: center;
+    font-size: 14px;
+    color: #93a0c6;
+    border-top: 1px solid #22305e;
+}
+
+.footer a {
+    display: inline-block;
+    margin-top: 8px;
+}
+
+/* ---------- Адаптивность ---------- */
+
+@media (max-width: 700px) {
+    .section h1 {
+        font-size: 30px;
+    }
+
+    .section h2 {
+        font-size: 23px;
+    }
+
+    .header__inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .header__nav a {
+        margin-left: 0;
+        margin-right: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        font-size: 15px;
+    }
+
+    .section {
+        padding: 30px 14px;
+    }
+
+    .section h1 {
+        font-size: 26px;
+    }
+
+    .lead {
+        font-size: 16px;
+    }
+
+    .header__nav a {
+        display: block;
+        margin-right: 0;
+        padding: 3px 0;
+    }
+
+    .planets th,
+    .planets td {
+        padding: 8px;
+        font-size: 14px;
+    }
+}
